@@ -1,0 +1,40 @@
+
+.reg-bg{
+  width: 100vw;          
+  height: 100vh;        
+  background-image: url('../assets/Bg.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+  position: relative;
+  top:0;
+  left:0;
+}
+.user-auth{
+ display: flex;
+flex-direction: column;
+gap: 16px;
+}
+
+@media screen and (min-width: 350px) and (max-width: 1024px) {
+  .user-auth {
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+}
+
+
+@media screen and (min-width: 1025px) {
+  .user-auth {
+    top: 100px;
+    left: 30px;
+    transform: none; 
+  }
+}
+.error{
+    color:red;
+    font-size: 10px;
+    padding-left: 10px;
+}
